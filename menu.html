@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Menu</title>
+<link rel="icon" href="breadicon.jpg">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="breadbasket.css">
+<script src="menu.js" defer></script>
+</head>
+<body>
+    <div id="wrapper">
+    <header>
+    <div class="headerimage">
+        <img src="banner.jpg" alt="Wooden Bread Shop Sign">
+    </div>
+    </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home<span class="rolling-pin">🥖</span></a></li>
+                <li><a href="about.html">About Us<span class="rolling-pin">🥖</span></a></li>
+                <li><a href="menu.html" class="current">Menu<span class="rolling-pin">🥖</span></a></li>
+                <li><a href="contact.html">Contact<span class="rolling-pin">🥖</span></a></li>
+                <li><a href="gallery.html">Gallery<span class="rolling-pin">🥖</span></a></li>
+                <li><a href="location.html">Location<span class="rolling-pin">🥖</span></a></li>
+            </ul>
+        </nav> 
+    <main>
+        <div class="menu-tabs">
+        <button type="button" class="menu-tab active"
+            onclick="showMenu('main-menu', this)">
+            Main Menu
+        </button>
+        <button type="button" class="menu-tab"
+            onclick="showMenu('breakfast-menu', this)">
+            Breakfast Menu
+        </button>
+    </div>
+
+    <!--Main Menu Section-->
+    <section id="main-menu" class="menu-content">
+        <h2>Main Menu</h2>
+        <img src="fullmenu.jpg" alt="Dolgeville Bread Basket main menu">
+        <h2>Main Menu</h2>
+        <a href="dbbfullmenu.pdf" download class="download-menu">
+        Download Main Menu (PDF)
+        </a>
+    </section>
+
+    <!--Breakfast Menu Section-->
+    </section>
+    <section id="breakfast-menu" class="menu-content" hidden>
+        <h2>Breakfast Menu</h2>
+        <img src="breakfastmenu.jpg" alt="Dolgeville Bread Basket breakfast menu">
+        <h2>Breakfast Menu</h2>
+        <a href="breakfast-menu.pdf" download class="download-menu">
+        Download Breakfast Menu (PDF)
+        </a>
+    </section>
+    </main>
+    <footer>
+        <p><small>&copy; 2026 Dolgeville Bread Basket</small></p>
+    </footer>
+    </div>
+</body>
+</html>
