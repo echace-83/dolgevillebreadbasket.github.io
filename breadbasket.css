@@ -256,7 +256,7 @@ footer p {
     text-decoration: none;
     border-radius: 5px;
     font-weight: bold;
-    margin-bottom: 5px;
+    margin-bottom: 3px;
 }
 
 .about-container {
@@ -269,10 +269,11 @@ footer p {
 /* Gallery Page Layout */
 .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 30px;
     max-width: 1000px;
     margin: 30px auto;
+    align-items: start;
 }
 
 .gallery-photo {
